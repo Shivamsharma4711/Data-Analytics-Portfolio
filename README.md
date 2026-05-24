@@ -38,9 +38,9 @@ Skills Used:
 
 ## Excel Projects
 
-### Sales Analysis
+### Store-Annual-Report
 Project Link:
-https://github.com/USERNAME/Sales-Analysis
+https://github.com/Shivamsharma4711/Store-Annual-Report
 
 Skills Used:
 - Excel
