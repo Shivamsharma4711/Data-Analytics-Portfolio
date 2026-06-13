@@ -4,6 +4,10 @@ Welcome to my Data Analytics Portfolio.
 
 ## SQL Projects
 
+### Chocolate-Sales-SQL-Analysis
+Project Link:
+https://github.com/Shivamsharma4711/Chocolate-sales-SQL-Analysis
+
 ### Pizza Hut Sales Analysis
 Project Link:
 https://github.com/Shivamsharma4711/Pizza-Hut-Database-Analysis
